@@ -1,55 +1,68 @@
-<p align="center">
-  <img src="./kuromi-banner.gif" width="100%" alt="Kuromi programando em pixel art">
-</p>
+<div align="center">
+  <img src="./kuromi-banner.gif" alt="Banner animado em pixel art da Kuromi programando com o Baku" width="100%" />
 
-<h1 align="center">Olá! Eu sou a Izabella 💜</h1>
+  <br /><br />
 
-<p align="center">
-  Estudante de Tecnologia da Informação na UNIVESP
-</p>
+  <h1>💜 Izabella Santana</h1>
+  <p>
+    <em>Estudante de Tecnologia da Informação construindo projetos práticos linha por linha.</em>
+  </p>
 
-<p align="center">
-  <i>Aprendendo, desenvolvendo e transformando ideias em código.</i>
-</p>
+  <p>
+    <img src="https://img.shields.io/badge/UNIVESP-Tecnologia_da_Informa%C3%A7%C3%A3o-6A0DAD?style=for-the-badge&logo=bookstack&logoColor=white" alt="Estudante de TI na UNIVESP" />
+    <img src="https://img.shields.io/badge/Foco-Software_%26_IA-9B5DE5?style=for-the-badge&logo=sparkles&logoColor=white" alt="Interesse em Desenvolvimento de Software e IA" />
+  </p>
+</div>
 
----
+<br />
 
-### 👩🏻‍💻 Sobre mim
+### 🌙 Sobre mim
 
-Sou estudante de Tecnologia da Informação na UNIVESP e tenho interesse em desenvolvimento de software e Inteligência Artificial.
+Sou estudante de **Tecnologia da Informação** na **UNIVESP** e tenho interesse em desenvolvimento de software e **Inteligência Artificial**.  
+Tenho me dedicado à programação, especialmente **Python**, desenvolvendo projetos práticos e aprofundando meus conhecimentos em tecnologia, Programação Orientada a Objetos e fundamentos de Back-End.
 
-Tenho me dedicado à programação, especialmente Python, desenvolvendo projetos práticos e aprofundando meus conhecimentos em tecnologia.
+<br />
 
-### 💻 Tecnologias e ferramentas
+### 🛠️ Tecnologias e ferramentas
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-9B72CF?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Java-9B72CF?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/SQL-9B72CF?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
-</p>
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-1A1025?style=for-the-badge&logo=python&logoColor=C77DFF" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-1A1025?style=for-the-badge&logo=openjdk&logoColor=C77DFF" alt="Java" />
+  <img src="https://img.shields.io/badge/SQL-1A1025?style=for-the-badge&logo=postgresql&logoColor=C77DFF" alt="SQL" />
+  <img src="https://img.shields.io/badge/Git-1A1025?style=for-the-badge&logo=git&logoColor=C77DFF" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-1A1025?style=for-the-badge&logo=github&logoColor=C77DFF" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-1A1025?style=for-the-badge&logo=visualstudiocode&logoColor=C77DFF" alt="Visual Studio Code" />
+</div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Git-9B72CF?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-9B72CF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  <img src="https://img.shields.io/badge/VS_Code-9B72CF?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
-</p>
+<br />
 
-### 🚀 Projetos
+### 💻 Projetos
 
-| Projeto | Descrição | Linguagem |
-|:---|:---|:---:|
-| [NexCalc](https://github.com/izabella-santana-dev/Calculadora-CLI) | Calculadora de terminal com operações matemáticas. | Python |
+<table>
+  <tr>
+    <td>
+      <strong>🧮 <a href="https://github.com/izabella-santana-dev/Calculadora-CLI">NexCalc</a></strong><br />
+      Calculadora de terminal desenvolvida em Python.<br /><br />
+      <img src="https://img.shields.io/badge/Python-6A0DAD?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/CLI-1A1025?style=flat-square&logo=windowsterminal&logoColor=C77DFF" alt="Terminal CLI" />
+    </td>
+  </tr>
+</table>
 
-### 📫 Vamos nos conectar?
+<br />
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/izabella-santana-077041349">
-    <img src="https://img.shields.io/badge/LinkedIn-Profile-9B72CF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+### 📬 Contato
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/izabella-santana-077041349" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Conectar_comigo-7B2CBF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn de Izabella Santana" />
   </a>
-</p>
+</div>
+
+<br />
 
 ---
 
-<p align="center">
-  💜 Obrigada por visitar meu perfil!
-</p>
+<div align="center">
+  <sub>Feito com carinho, café e código em roxo 🖤💜</sub>
+</div>
