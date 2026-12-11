@@ -5,12 +5,12 @@
 
   <h1>💜 Izabella Santana</h1>
   <p>
-    <em>Estudante de Tecnologia da Informação construindo projetos práticos linha por linha.</em>
+    <em>Estudante de Tecnologia da Informação construindo minha jornada rumo à Engenharia de IA.</em>
   </p>
 
   <p>
     <img src="https://img.shields.io/badge/UNIVESP-Tecnologia_da_Informa%C3%A7%C3%A3o-6A0DAD?style=for-the-badge&logo=bookstack&logoColor=white" alt="Estudante de TI na UNIVESP" />
-    <img src="https://img.shields.io/badge/Foco-Software_%26_IA-9B5DE5?style=for-the-badge&logo=sparkles&logoColor=white" alt="Interesse em Desenvolvimento de Software e IA" />
+    <img src="https://img.shields.io/badge/Objetivo-AI_Engineer-9B5DE5?style=for-the-badge&logo=sparkles&logoColor=white" alt="Estudando para ser AI Engineer" />
   </p>
 </div>
 
@@ -18,8 +18,8 @@
 
 ### 🌙 Sobre mim
 
-Sou estudante de **Tecnologia da Informação** na **UNIVESP** e tenho interesse em desenvolvimento de software e **Inteligência Artificial**.  
-Tenho me dedicado à programação, especialmente **Python**, desenvolvendo projetos práticos e aprofundando meus conhecimentos em tecnologia, Programação Orientada a Objetos e fundamentos de Back-End.
+Sou estudante de **Tecnologia da Informação** na **UNIVESP** e estou me dedicando aos estudos para me tornar **AI Engineer**.  
+Tenho focado em desenvolvimento de software e **Inteligência Artificial**, especialmente com **Python**, construindo projetos práticos e aprofundando meus conhecimentos em Programação Orientada a Objetos, bancos de dados e fundamentos de Back-End.
 
 <br />
 
@@ -31,7 +31,7 @@ Tenho me dedicado à programação, especialmente **Python**, desenvolvendo proj
   <img src="https://img.shields.io/badge/SQL-1A1025?style=for-the-badge&logo=postgresql&logoColor=C77DFF" alt="SQL" />
   <img src="https://img.shields.io/badge/Git-1A1025?style=for-the-badge&logo=git&logoColor=C77DFF" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-1A1025?style=for-the-badge&logo=github&logoColor=C77DFF" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-1A1025?style=for-the-badge&logo=visualstudiocode&logoColor=C77DFF" alt="Visual Studio Code" />
+  <img src="https://img.shields.io/badge/VS_Code-1A1025?style=for-the-badge&logo=visual-studio-code&logoColor=C77DFF" alt="Visual Studio Code" />
 </div>
 
 <br />
@@ -64,5 +64,5 @@ Tenho me dedicado à programação, especialmente **Python**, desenvolvendo proj
 ---
 
 <div align="center">
-  <sub>Feito com carinho, café e código em roxo 🖤💜</sub>
+  <sub>Obrigada por visitar meu perfil! 🖤💜</sub>
 </div>
