@@ -26,12 +26,9 @@ Tenho focado em desenvolvimento de software e **Inteligência Artificial**, espe
 ### 🛠️ Tecnologias e ferramentas
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Python-1A1025?style=for-the-badge&logo=python&logoColor=C77DFF" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-1A1025?style=for-the-badge&logo=openjdk&logoColor=C77DFF" alt="Java" />
-  <img src="https://img.shields.io/badge/SQL-1A1025?style=for-the-badge&logo=postgresql&logoColor=C77DFF" alt="SQL" />
-  <img src="https://img.shields.io/badge/Git-1A1025?style=for-the-badge&logo=git&logoColor=C77DFF" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-1A1025?style=for-the-badge&logo=github&logoColor=C77DFF" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-1A1025?style=for-the-badge&logo=visual-studio-code&logoColor=C77DFF" alt="Visual Studio Code" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,java,postgres,git,github,vscode&theme=dark" alt="Python, Java, PostgreSQL, Git, GitHub e VS Code" />
+  </a>
 </div>
 
 <br />
