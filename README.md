@@ -27,8 +27,11 @@ Tenho focado em desenvolvimento de software e **Inteligência Artificial**, espe
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,java,postgres,git,github,vscode&theme=dark" alt="Python, Java, PostgreSQL, Git, GitHub e VS Code" />
+    <img src="https://skillicons.dev/icons?i=py,java,postgres,git,github&theme=dark" alt="Python, Java, SQL, Git e GitHub" />
   </a>
+  <br /><br />
+  <img src="https://img.shields.io/badge/API_REST-1A1025?style=for-the-badge&logo=fastapi&logoColor=C77DFF" alt="API REST" />
+  <img src="https://img.shields.io/badge/IA-1A1025?style=for-the-badge&logo=sparkles&logoColor=C77DFF" alt="IA" />
 </div>
 
 <br />
